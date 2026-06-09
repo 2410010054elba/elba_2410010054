@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>Promo & Diskon - ELBASTORE</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">ELBASTORE</a>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="topup.php">Top Up</a></li>
+                <li><a href="promo.html">Promo</a></li>
+                <li><a href="contact.html">Kontak</a></li>
+            </ul>
+            <div class="mobile-menu" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Promo & Diskon Menarik</h1>
+            <p>Dapatkan penawaran terbaik untuk top up game favorit Anda!</p>
+        </div>
+    </section>
+
+    <section class="games-section">
+        <div class="container">
+            <h2 class="section-title">Promo Terbaru</h2>
+            
+            <div class="promo-grid">
+                <div class="promo-card">
+                    <div class="promo-discount">DISKON 15%</div>
+                    <div class="promo-title">Mobile Legends Diamond</div>
+                    <div class="promo-desc">Hemat hingga 15% untuk semua nominal diamond Mobile Legends. Berlaku untuk pembelian minimal 100 diamond.</div>
+                    <a href="topup.php" class="btn" style="background: rgba(255,255,255,0.2); border: 2px solid white;">Claim Sekarang</a>
+                </div>
+
+                <div class="promo-card">
+                    <div class="promo-discount">CASHBACK 20%</div>
+                    <div class="promo-title">Free Fire Diamond</div>
+                    <div class="promo-desc">Dapatkan cashback 20% untuk top up Free Fire. Maksimal cashback Rp 50.000 per transaksi.</div>
+                    <a href="topup.php" class="btn" style="background: rgba(255,255,255,0.2); border: 2px solid white;">Ambil Promo</a>
+                </div>
+
+                <div class="promo-card">
+                    <div class="promo-discount">BUY 2 GET 1</div>
+                    <div class="promo-title">Valorant VP</div>
+                    <div class="promo-desc">Beli 2 paket VP Valorant dan dapatkan 1 paket gratis. Promo terbatas untuk 100 pembeli pertama.</div>
+                    <a href="topup.php" class="btn" style="background: rgba(255,255,255,0.2); border: 2px solid white;">Beli Sekarang</a>
+                </div>
+
+                <div class="promo-card">
+                    <div class="promo-discount">BONUS 25%</div>
+                    <div class="promo-title">Genshin Impact</div>
+                    <div class="promo-desc">Bonus 25% Genesis Crystal untuk setiap pembelian. Berlaku untuk semua nominal, tanpa minimum pembelian.</div>
+                    <a href="topup.php" class="btn" style="background: rgba(255,255,255,0.2); border: 2px solid white;">Dapatkan Bonus</a>
+                </div>
+
+                <div class="promo-card">
+                    <div class="promo-discount">FLASH SALE</div>
+                    <div class="promo-title">PUBG Mobile UC</div>
+                    <div class="promo-desc">Flash sale UC PUBG Mobile dengan harga super murah! Hanya berlaku 24 jam. Buruan sebelum kehabisan!</div>
+                    <a href="topup.php" class="btn" style="background: rgba(255,255,255,0.2); border: 2px solid white;">Beli Cepat</a>
+                </div>
+
+                <div class="promo-card">
+                    <div class="promo-discount">WEEKEND DEAL</div>
+                    <div class="promo-title">Semua Game</div>
+                    <div class="promo-desc">Setiap weekend dapatkan diskon 10% untuk semua game. Promo khusus member setia ELBASTORE.</div>
+                    <a href="topup.php" class="btn" style="background: rgba(255,255,255,0.2); border: 2px solid white;">Klaim Diskon</a>
+                </div>
+            </div>
+
+            <!-- Syarat dan Ketentuan -->
+            <div class="form-container" style="margin-top: 3rem;">
+                <h3 style="color: var(--dark-blue); margin-bottom: 1.5rem;">📋 Syarat dan Ketentuan Promo</h3>
+                <ul style="color: var(--gray); line-height: 1.8;">
+                    <li>Promo berlaku untuk semua pengguna ELBASTORE yang telah terverifikasi</li>
+                    <li>Setiap akun hanya dapat menggunakan satu jenis promo per hari</li>
+                    <li>Promo tidak dapat digabungkan dengan penawaran lainnya</li>
+                    <li>Cashback akan dikreditkan dalam 1x24 jam setelah transaksi berhasil</li>
+                    <li>ELBASTORE berhak mengubah atau membatalkan promo tanpa pemberitahuan sebelumnya</li>
+                    <li>Untuk informasi lebih lanjut, hubungi customer service di WhatsApp: +6281935397035</li>
+                </ul>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="form-container" style="margin-top: 2rem; text-align: center;">
+                <h3 style="color: var(--dark-blue); margin-bottom: 1rem;">🔔 Jangan Lewatkan Promo Terbaru!</h3>
+                <p style="color: var(--gray); margin-bottom: 2rem;">
+                    Daftarkan email Anda untuk mendapatkan notifikasi promo dan penawaran eksklusif dari ELBASTORE
+                </p>
+                <div style="display: flex; gap: 1rem; max-width: 400px; margin: 0 auto;">
+                    <input type="email" class="form-control" placeholder="Masukkan email Anda" style="flex: 1;">
+                    <button class="btn btn-success" onclick="subscribeNewsletter()">Daftar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ELBASTORE</h3>
+                    <p>Platform top up game terpercaya dengan layanan 24/7 dan harga terjangkau untuk semua gamer Indonesia.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Layanan</h3>
+                    <a href="topup.php">Top Up Game</a>
+                    <a href="promo.html">Promo & Diskon</a>
+                    <a href="contact.html">Customer Service</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontak</h3>
+                    <p>📱 WhatsApp: 081935397035</p>
+                    <p>📧 Email: <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="65161015150a1711250009070416110a17004b060a08">[email&#160;protected]</a></p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook">📘</a>
+                        <a href="#" title="Instagram">📷</a>
+                        <a href="#" title="TikTok">🎵</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ELBASTORE. Semua hak cipta dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="./script.js"></script>
+</body>
+
+</html>
